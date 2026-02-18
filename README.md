@@ -129,7 +129,3 @@ Cada proyecto incluye:
 - **Domingo:** Preparación entrevistas + descanso (1-2 hrs)
 
 ---
-
-## 🚀 ¡Comencemos!
-
-Ve a la carpeta `01-fraud-detection/` para empezar tu primer proyecto.
