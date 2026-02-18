@@ -2,8 +2,6 @@
 ## Tu Camino a ML Engineer/Data Scientist en Fintech (3-4 meses)
 
 ### 👨‍💻 Perfil
-- **Background:** Ingeniería en Sistemas Inteligentes
-- **Experiencia:** 3 años Python + Fundamentos ML
 - **Objetivo:** ML Engineer/Data Scientist en Fintech
 - **Timeline:** 3-4 meses
 - **Stack:** Python, Anaconda, Jupyter, scikit-learn, TensorFlow, FastAPI, Docker, Git
